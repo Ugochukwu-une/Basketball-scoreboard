@@ -1,8 +1,42 @@
 body {
     margin: 0;
+    background-color: greenyellow;
 }
 
 .container {
     display: flex;
     justify-content: space-around;
+}
+
+@font-face {                
+    font-family: 'CursedTimer';                
+    src: url("ttf/");                
+}
+
+h1 {
+    color: #1B244A;
+    text-align: center;
+}
+
+.display {
+    width: 120;
+    height: 100;
+    color: white;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */ 
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 70px;
+    margin: 15px 0;
+    font-family: 'CursedTimer', sans-serif;              
+    background: #1B244A;
+}
+
+.btn {
+    display: flex;
+    justify-content: space-evenly; /* Options: space-between, space-around, center */
+    width: 100%;
+    
+
 }
